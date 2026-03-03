@@ -1,0 +1,20 @@
+num1 = int(input("أدخل الرقم الأول:\n"))
+print("تحذير: لا تدخل صفر في الرقم الثاني لأنها تعتبر كميه غير معرفه")
+num2 = int(input("أدخل الرقم الثاني:\n"))
+sign = input ("أدخل الاشاره:\n")
+if sign == "*":
+	print (num1 * num2)
+elif sign == "+":
+	print (num1 + num2) 
+elif sign == "-":
+	print (num1 - num2)
+elif sign == "/":
+	print (num1 / num2)
+elif sign == "%":
+	print (num1 % num2)
+elif sign == "÷":
+	print (num1 / num2)
+elif sign == "×":
+	print (num1 * num2)
+else:
+	print ("إما هناك عملية معقدة لا تتوفر هنا أو هناك خطأ أو الأرقام باللغه العربيه")
